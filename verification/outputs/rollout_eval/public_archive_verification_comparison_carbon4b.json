@@ -1,0 +1,251 @@
+{
+  "archive_revision": "6ca212e9c2039373f6e5069d37ffa9db66e23736",
+  "generators": {
+    "Codestral-Latest": {
+      "tasks": 85,
+      "candidates_per_task": 8,
+      "policies": {
+        "carbon4b": {
+          "verified_count_by_budget": [
+            34.0,
+            34.0,
+            35.0,
+            35.0,
+            35.0,
+            35.0,
+            35.0,
+            35.0
+          ]
+        }
+      },
+      "recovery": {
+        "first_candidate_verified": 34.0,
+        "eight_candidate_yield": 35.0,
+        "runs_per_recovery_target": {
+          "85": 1,
+          "90": 1,
+          "95": 1,
+          "100": 3
+        }
+      },
+      "batch_scoring_seconds": 33.50767128999999
+    },
+    "DSCoder-6.7b-Ins": {
+      "tasks": 85,
+      "candidates_per_task": 8,
+      "policies": {
+        "carbon4b": {
+          "verified_count_by_budget": [
+            27.0,
+            28.0,
+            29.0,
+            29.0,
+            30.0,
+            30.0,
+            30.0,
+            30.0
+          ]
+        }
+      },
+      "recovery": {
+        "first_candidate_verified": 27.0,
+        "eight_candidate_yield": 30.0,
+        "runs_per_recovery_target": {
+          "85": 1,
+          "90": 1,
+          "95": 3,
+          "100": 5
+        }
+      },
+      "batch_scoring_seconds": 31.686079433000003
+    }
+  },
+  "model": "carbon4b",
+  "public_reference": {
+    "Codestral-Latest": {
+      "first_candidate_verified": 31,
+      "eight_candidate_yield": 35,
+      "runs_per_recovery_target": {
+        "85": 1,
+        "90": 2,
+        "95": 2,
+        "100": 4
+      }
+    },
+    "DSCoder-6.7b-Ins": {
+      "first_candidate_verified": 22,
+      "eight_candidate_yield": 30,
+      "runs_per_recovery_target": {
+        "85": 3,
+        "90": 3,
+        "95": 7,
+        "100": 8
+      }
+    },
+    "Qwen2.5-Coder-Ins-7B": {
+      "first_candidate_verified": 25,
+      "eight_candidate_yield": 29,
+      "runs_per_recovery_target": {
+        "85": 1,
+        "90": 2,
+        "95": 3,
+        "100": 5
+      }
+    },
+    "Qwen2.5-Coder-Ins-32B": {
+      "first_candidate_verified": 35,
+      "eight_candidate_yield": 40,
+      "runs_per_recovery_target": {
+        "85": 1,
+        "90": 2,
+        "95": 2,
+        "100": 7
+      }
+    },
+    "Qwen2.5-Ins-7B": {
+      "first_candidate_verified": 22,
+      "eight_candidate_yield": 24,
+      "runs_per_recovery_target": {
+        "85": 1,
+        "90": 1,
+        "95": 2,
+        "100": 7
+      }
+    },
+    "DSCoder-33b-Ins": {
+      "first_candidate_verified": 30,
+      "eight_candidate_yield": 34,
+      "runs_per_recovery_target": {
+        "85": 1,
+        "90": 2,
+        "95": 3,
+        "100": 4
+      }
+    },
+    "Mistral-Large": {
+      "first_candidate_verified": 38,
+      "eight_candidate_yield": 42,
+      "runs_per_recovery_target": {
+        "85": 1,
+        "90": 1,
+        "95": 2,
+        "100": 6
+      }
+    },
+    "Claude-3-Haiku": {
+      "first_candidate_verified": 25,
+      "eight_candidate_yield": 27,
+      "runs_per_recovery_target": {
+        "85": 1,
+        "90": 1,
+        "95": 3,
+        "100": 5
+      }
+    },
+    "EXAONE-4.0-32B": {
+      "first_candidate_verified": 75,
+      "eight_candidate_yield": null,
+      "runs_per_recovery_target": null
+    },
+    "LLama3.3-70b-Ins": {
+      "first_candidate_verified": 34,
+      "eight_candidate_yield": 38,
+      "runs_per_recovery_target": {
+        "85": 1,
+        "90": 4,
+        "95": 5,
+        "100": 7
+      }
+    },
+    "Qwen2.5-Ins-72B": {
+      "first_candidate_verified": 34,
+      "eight_candidate_yield": 37,
+      "runs_per_recovery_target": {
+        "85": 1,
+        "90": 1,
+        "95": 3,
+        "100": 5
+      }
+    },
+    "Qwen3-235B-A22B": {
+      "first_candidate_verified": 73,
+      "eight_candidate_yield": null,
+      "runs_per_recovery_target": null
+    },
+    "Llama-3_1-Nemotron-Ultra-253B-v1": {
+      "first_candidate_verified": 63,
+      "eight_candidate_yield": null,
+      "runs_per_recovery_target": null
+    },
+    "DeepSeek-R1-0528": {
+      "first_candidate_verified": 77,
+      "eight_candidate_yield": 82,
+      "runs_per_recovery_target": {
+        "85": 1,
+        "90": 1,
+        "95": 2,
+        "100": 3
+      }
+    },
+    "DeepSeek-V3": {
+      "first_candidate_verified": 52,
+      "eight_candidate_yield": 58,
+      "runs_per_recovery_target": {
+        "85": 1,
+        "90": 2,
+        "95": 2,
+        "100": 6
+      }
+    },
+    "Qwen2-Ins-72B": {
+      "first_candidate_verified": 26,
+      "eight_candidate_yield": 32,
+      "runs_per_recovery_target": {
+        "85": 3,
+        "90": 3,
+        "95": 5,
+        "100": 8
+      }
+    },
+    "Qwen2.5-Ins-32B": {
+      "first_candidate_verified": 32,
+      "eight_candidate_yield": 38,
+      "runs_per_recovery_target": {
+        "85": 2,
+        "90": 2,
+        "95": 5,
+        "100": 7
+      }
+    },
+    "OpenReasoning-Nemotron-32B": {
+      "first_candidate_verified": 75,
+      "eight_candidate_yield": 79,
+      "runs_per_recovery_target": {
+        "85": 1,
+        "90": 1,
+        "95": 2,
+        "100": 8
+      }
+    },
+    "DeepSeek-R1-Preview": {
+      "first_candidate_verified": 69,
+      "eight_candidate_yield": 73,
+      "runs_per_recovery_target": {
+        "85": 1,
+        "90": 1,
+        "95": 2,
+        "100": 5
+      }
+    },
+    "OpenCodeReasoning-Nemotron-1.1-32B": {
+      "first_candidate_verified": 71,
+      "eight_candidate_yield": 76,
+      "runs_per_recovery_target": {
+        "85": 1,
+        "90": 1,
+        "95": 2,
+        "100": 4
+      }
+    }
+  }
+}

@@ -1,0 +1,153 @@
+{
+  "archive_revision": "6ca212e9c2039373f6e5069d37ffa9db66e23736",
+  "generators": {
+    "Codestral-Latest": {
+      "tasks": 85,
+      "candidates_per_task": 8,
+      "policies": {
+        "published_order": {
+          "verified_count_by_budget": [
+            31.0,
+            34.0,
+            34.0,
+            35.0,
+            35.0,
+            35.0,
+            35.0,
+            35.0
+          ],
+          "ours_minus_policy_at_one_pp": 0.0,
+          "paired_task_ci_pp": [
+            -3.5294117647058822,
+            3.5294117647058822
+          ]
+        },
+        "uniform": {
+          "verified_count_by_budget": [
+            32.5,
+            33.714285714285715,
+            34.285714285714285,
+            34.64285714285714,
+            34.85714285714286,
+            34.964285714285715,
+            35.0,
+            35.0
+          ],
+          "ours_minus_policy_at_one_pp": -1.7647058823529411,
+          "paired_task_ci_pp": [
+            -5.294117647058823,
+            1.1764705882352942
+          ]
+        },
+        "surrogate": {
+          "verified_count_by_budget": [
+            31.0,
+            34.0,
+            35.0,
+            35.0,
+            35.0,
+            35.0,
+            35.0,
+            35.0
+          ],
+          "ours_minus_policy_at_one_pp": 0.0,
+          "paired_task_ci_pp": [
+            0.0,
+            0.0
+          ]
+        },
+        "base14b": {
+          "verified_count_by_budget": [
+            31.0,
+            34.0,
+            35.0,
+            35.0,
+            35.0,
+            35.0,
+            35.0,
+            35.0
+          ],
+          "ours_minus_policy_at_one_pp": 0.0,
+          "paired_task_ci_pp": [
+            -3.5294117647058822,
+            3.5294117647058822
+          ]
+        }
+      }
+    },
+    "DSCoder-6.7b-Ins": {
+      "tasks": 85,
+      "candidates_per_task": 8,
+      "policies": {
+        "published_order": {
+          "verified_count_by_budget": [
+            22.0,
+            25.0,
+            27.0,
+            28.0,
+            28.0,
+            28.0,
+            29.0,
+            30.0
+          ],
+          "ours_minus_policy_at_one_pp": 5.882352941176471,
+          "paired_task_ci_pp": [
+            1.1764705882352942,
+            11.764705882352942
+          ]
+        },
+        "uniform": {
+          "verified_count_by_budget": [
+            22.5,
+            24.571428571428573,
+            25.91071428571429,
+            26.9,
+            27.732142857142858,
+            28.5,
+            29.25,
+            30.0
+          ],
+          "ours_minus_policy_at_one_pp": 5.294117647058823,
+          "paired_task_ci_pp": [
+            1.6176470588235294,
+            9.705882352941176
+          ]
+        },
+        "surrogate": {
+          "verified_count_by_budget": [
+            27.0,
+            29.0,
+            29.0,
+            29.0,
+            29.0,
+            30.0,
+            30.0,
+            30.0
+          ],
+          "ours_minus_policy_at_one_pp": 0.0,
+          "paired_task_ci_pp": [
+            0.0,
+            0.0
+          ]
+        },
+        "base14b": {
+          "verified_count_by_budget": [
+            26.0,
+            29.0,
+            29.0,
+            29.0,
+            29.0,
+            30.0,
+            30.0,
+            30.0
+          ],
+          "ours_minus_policy_at_one_pp": 1.1764705882352942,
+          "paired_task_ci_pp": [
+            -2.3529411764705883,
+            5.882352941176471
+          ]
+        }
+      }
+    }
+  }
+}

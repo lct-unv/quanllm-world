@@ -1,0 +1,44 @@
+{
+  "carbon4b": {
+    "majority": {
+      "seconds": 201.68487915233283,
+      "saved_pct": 50.05786476858077
+    },
+    "strict": {
+      "seconds": 606.7323136370821,
+      "saved_pct": -0.14686892256938755
+    },
+    "empirical": {
+      "seconds": 246.69014965063832,
+      "saved_pct": 42.12984456066757
+    }
+  },
+  "carbon8b": {
+    "majority": {
+      "seconds": 405.1855823916662,
+      "saved_pct": -0.3339131553922847
+    },
+    "strict": {
+      "seconds": 606.8907983264157,
+      "saved_pct": -0.1730283095876528
+    },
+    "empirical": {
+      "seconds": 427.5972730510828,
+      "saved_pct": -0.30850721824435823
+    }
+  },
+  "surrogate": {
+    "majority": {
+      "seconds": 405.4554715840005,
+      "saved_pct": -0.40074435561765487
+    },
+    "strict": {
+      "seconds": 607.16068751875,
+      "saved_pct": -0.21757605652781287
+    },
+    "empirical": {
+      "seconds": 427.86716224341717,
+      "saved_pct": -0.3718195537141922
+    }
+  }
+}

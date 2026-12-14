@@ -1,0 +1,110 @@
+{
+  "revision": "6ca212e9c2039373f6e5069d37ffa9db66e23736",
+  "target_tasks": 85,
+  "models": {
+    "Codestral-Latest": {
+      "matched_tasks": 85,
+      "verified_count_by_budget": [
+        31,
+        34,
+        34,
+        35,
+        35,
+        35,
+        35,
+        35
+      ]
+    },
+    "DSCoder-6.7b-Ins": {
+      "matched_tasks": 85,
+      "verified_count_by_budget": [
+        22,
+        25,
+        27,
+        28,
+        28,
+        28,
+        29,
+        30
+      ]
+    },
+    "Qwen2.5-Coder-Ins-7B": {
+      "matched_tasks": 85,
+      "verified_count_by_budget": [
+        25,
+        27,
+        28,
+        28,
+        29,
+        29,
+        29,
+        29
+      ]
+    },
+    "Qwen2.5-Coder-Ins-32B": {
+      "matched_tasks": 85,
+      "verified_count_by_budget": [
+        35,
+        38,
+        38,
+        38,
+        38,
+        39,
+        40,
+        40
+      ]
+    },
+    "Qwen2.5-Ins-7B": {
+      "matched_tasks": 85,
+      "verified_count_by_budget": [
+        22,
+        23,
+        23,
+        23,
+        23,
+        23,
+        24,
+        24
+      ]
+    },
+    "DSCoder-33b-Ins": {
+      "matched_tasks": 85,
+      "verified_count_by_budget": [
+        30,
+        32,
+        33,
+        34,
+        34,
+        34,
+        34,
+        34
+      ]
+    },
+    "Mistral-Large": {
+      "matched_tasks": 85,
+      "verified_count_by_budget": [
+        38,
+        40,
+        40,
+        40,
+        41,
+        42,
+        42,
+        42
+      ]
+    },
+    "Claude-3-Haiku": {
+      "matched_tasks": 85,
+      "verified_count_by_budget": [
+        25,
+        25,
+        26,
+        26,
+        27,
+        27,
+        27,
+        27
+      ]
+    }
+  }
+}

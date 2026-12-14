@@ -1,0 +1,35 @@
+{
+  "model": "Carbon-14B",
+  "per_task": {
+    "parallel_radix_sort": {
+      "expected_checks": 4.0,
+      "random_expected_checks": 6.25,
+      "top1": 0.0
+    },
+    "parbutterfly": {
+      "expected_checks": 1.0,
+      "random_expected_checks": 1.0434782608695652,
+      "top1": 1.0
+    },
+    "hypergraph_core_numbers": {
+      "expected_checks": 2.0,
+      "random_expected_checks": 1.7142857142857142,
+      "top1": 0.0
+    },
+    "kmeans_gpu_kernel_optimization": {
+      "expected_checks": 1.0,
+      "random_expected_checks": 2.0,
+      "top1": 1.0
+    },
+    "dbscan_gpu_kernel_optimization": {
+      "expected_checks": 1.0,
+      "random_expected_checks": 2.7777777777777777,
+      "top1": 1.0
+    }
+  },
+  "task_macro_mean": {
+    "expected_checks": 1.8,
+    "random_expected_checks": 2.7571083505866114,
+    "top1": 0.6
+  }
+}

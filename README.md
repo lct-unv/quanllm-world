@@ -4,6 +4,10 @@
 
 QuanLLM-World learns from executed Python mutations to predict test behavior and prioritize program verification. A shared Qwen3-14B adapter predicts per-test outcomes and suite verdicts.
 
+## Verification cost analysis
+
+[Run the offline analysis](verification/README.md) for Carbon-4B, 8B and 14B. The release includes candidate scores, execution labels, timing data, paired repeat checks and figure scripts. The earlier training archives are listed below.
+
 ## Release status
 
 | Artifact | Location |
@@ -46,4 +50,4 @@ The reproduction guide in the source archive lists the full replay and figure co
 
 The research data archive contains execution annotations, packed training splits, archived predictions, candidate pools, and figure inputs. Its README documents the upstream sources and terms. KodCode-V1 material retains its CC BY-NC 4.0 terms. LiveCodeBench v6 question IDs identify the benchmark tasks used in the archived evaluation.
 
-[KodCode-V1](https://huggingface.co/datasets/KodCode/KodCode-V1) · [LiveCodeBench](https://github.com/LiveCodeBench/LiveCodeBench)
+[KodCode-V1](https://huggingface.co/datasets/KodCode/KodCode-V1) 路 [LiveCodeBench](https://github.com/LiveCodeBench/LiveCodeBench)

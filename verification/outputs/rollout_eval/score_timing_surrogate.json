@@ -1,0 +1,44 @@
+{
+  "coder7b": {
+    "problems": 128,
+    "candidate_scores": {
+      "full": 1024,
+      "selective": 372
+    },
+    "prompt_tokens": {
+      "full": 1851674,
+      "selective": 483542
+    },
+    "seconds": {
+      "full": [
+        151.57996693399997,
+        151.90785753199998
+      ],
+      "selective": [
+        38.87912385799996,
+        39.10203104900006
+      ]
+    }
+  },
+  "base14b": {
+    "problems": 128,
+    "candidate_scores": {
+      "full": 1024,
+      "selective": 497
+    },
+    "prompt_tokens": {
+      "full": 2146124,
+      "selective": 781576
+    },
+    "seconds": {
+      "full": [
+        177.74784205700007,
+        238.14537664699992
+      ],
+      "selective": [
+        64.26667252899995,
+        64.25931846100002
+      ]
+    }
+  }
+}

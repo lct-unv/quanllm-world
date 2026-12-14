@@ -1,0 +1,78 @@
+{
+  "random": {
+    "seconds": [
+      206.0398565129999,
+      815.0716164189998,
+      198.72135837799942
+    ],
+    "checks": [
+      1,
+      4,
+      1
+    ],
+    "success": [
+      true,
+      true,
+      true
+    ],
+    "mean_seconds": 406.6109437699997,
+    "saving_pct_vs_three_random_runs": 0.0
+  },
+  "QuanLLM-V3-Carbon-4B": {
+    "seconds": [
+      197.95619590800015,
+      197.22145665899916,
+      197.45173909199912
+    ],
+    "checks": [
+      1,
+      1,
+      1
+    ],
+    "success": [
+      true,
+      true,
+      true
+    ],
+    "mean_seconds": 197.5431305529995,
+    "saving_pct_vs_three_random_runs": 51.41716336470763
+  },
+  "QuanLLM-V3-Carbon-8B": {
+    "seconds": [
+      412.7120108910003,
+      609.0737253450006,
+      396.526366570999
+    ],
+    "checks": [
+      2,
+      3,
+      2
+    ],
+    "success": [
+      true,
+      true,
+      true
+    ],
+    "mean_seconds": 472.77070093566664,
+    "saving_pct_vs_three_random_runs": -16.271022258340963
+  },
+  "QuanLLM-V3-Carbon-14B": {
+    "seconds": [
+      405.04982705600014,
+      403.83457024400013,
+      411.2809453690006
+    ],
+    "checks": [
+      2,
+      2,
+      2
+    ],
+    "success": [
+      true,
+      true,
+      true
+    ],
+    "mean_seconds": 406.72178088966695,
+    "saving_pct_vs_three_random_runs": -0.027258764518123257
+  }
+}

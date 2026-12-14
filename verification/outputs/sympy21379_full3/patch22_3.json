@@ -1,0 +1,24 @@
+{
+  "seconds": 3240.594527194,
+  "tests": 10303,
+  "suite": "4468a96df6368710f25ef2faf103fe50954666bec3496595db310f21abe4b39d",
+  "failures": [
+    "sympy.integrals.tests.test_manual::test_issue_10847",
+    "sympy.solvers.ode.tests.test_systems::test_linear_new_order1_type2_de_lorentz_slow_check",
+    "sympy.solvers.ode.tests.test_systems::test_linear_3eq_order1_type4_long_dsolve_dotprodsimp",
+    "sympy.solvers.ode.tests.test_systems::test_linear_3eq_order1_type4_long_check"
+  ],
+  "skip_count": 664,
+  "target": [
+    "sympy.core.tests.test_arit::test_Mod"
+  ],
+  "broken": [],
+  "cpu": 16,
+  "candidate": 22,
+  "started": "2026-12-14T00:56:33+08:00",
+  "ended": "2026-12-14T01:50:48+08:00",
+  "issue10847_failed": true,
+  "new_vs_original": [
+    "sympy.integrals.tests.test_manual::test_issue_10847"
+  ]
+}

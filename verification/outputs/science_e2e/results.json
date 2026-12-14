@@ -1,0 +1,186 @@
+{
+  "matplotlib__matplotlib-29388": {
+    "random": {
+      "rounds": 3,
+      "success": 3,
+      "mean_seconds": 21.814520803333227,
+      "checks": [
+        1,
+        1,
+        1
+      ],
+      "rank_seconds": 9.183333228672078e-07
+    },
+    "QuanLLM-V3-Carbon-4B": {
+      "rounds": 3,
+      "success": 3,
+      "mean_seconds": 22.55972193533334,
+      "checks": [
+        1,
+        1,
+        1
+      ],
+      "rank_seconds": 0.41241079066670255
+    },
+    "QuanLLM-V3-Carbon-8B": {
+      "rounds": 3,
+      "success": 3,
+      "mean_seconds": 23.126428807999975,
+      "checks": [
+        1,
+        1,
+        1
+      ],
+      "rank_seconds": 0.6753663643334372
+    },
+    "QuanLLM-V3-Carbon-14B": {
+      "rounds": 3,
+      "success": 3,
+      "mean_seconds": 22.900541982999965,
+      "checks": [
+        1,
+        1,
+        1
+      ],
+      "rank_seconds": 1.017143290666657
+    }
+  },
+  "matplotlib__matplotlib-29249": {
+    "random": {
+      "rounds": 3,
+      "success": 3,
+      "mean_seconds": 58.02115623199992,
+      "checks": [
+        2,
+        3,
+        3
+      ],
+      "rank_seconds": 7.913331501185894e-07
+    },
+    "QuanLLM-V3-Carbon-4B": {
+      "rounds": 3,
+      "success": 3,
+      "mean_seconds": 44.78037297266663,
+      "checks": [
+        2,
+        2,
+        2
+      ],
+      "rank_seconds": 0.54033166066669
+    },
+    "QuanLLM-V3-Carbon-8B": {
+      "rounds": 3,
+      "success": 3,
+      "mean_seconds": 44.447270864666656,
+      "checks": [
+        2,
+        2,
+        2
+      ],
+      "rank_seconds": 0.6464054883332816
+    },
+    "QuanLLM-V3-Carbon-14B": {
+      "rounds": 3,
+      "success": 3,
+      "mean_seconds": 45.17080255166669,
+      "checks": [
+        2,
+        2,
+        2
+      ],
+      "rank_seconds": 0.949990107000076
+    }
+  },
+  "matplotlib__matplotlib-29537": {
+    "random": {
+      "rounds": 3,
+      "success": 3,
+      "mean_seconds": 21.953635676999966,
+      "checks": [
+        1,
+        1,
+        1
+      ],
+      "rank_seconds": 9.183333228672078e-07
+    },
+    "QuanLLM-V3-Carbon-4B": {
+      "rounds": 3,
+      "success": 3,
+      "mean_seconds": 22.043392391666657,
+      "checks": [
+        1,
+        1,
+        1
+      ],
+      "rank_seconds": 0.30484659400000663
+    },
+    "QuanLLM-V3-Carbon-8B": {
+      "rounds": 3,
+      "success": 3,
+      "mean_seconds": 21.776103445333472,
+      "checks": [
+        1,
+        1,
+        1
+      ],
+      "rank_seconds": 0.3487672603334886
+    },
+    "QuanLLM-V3-Carbon-14B": {
+      "rounds": 3,
+      "success": 3,
+      "mean_seconds": 22.557712701999964,
+      "checks": [
+        1,
+        1,
+        1
+      ],
+      "rank_seconds": 0.5230323023333767
+    }
+  },
+  "pydata__xarray-9974": {
+    "random": {
+      "rounds": 3,
+      "success": 3,
+      "mean_seconds": 14.635337930666537,
+      "checks": [
+        1,
+        1,
+        1
+      ],
+      "rank_seconds": 8.349998097401112e-07
+    },
+    "QuanLLM-V3-Carbon-4B": {
+      "rounds": 3,
+      "success": 3,
+      "mean_seconds": 15.281224870999987,
+      "checks": [
+        1,
+        1,
+        1
+      ],
+      "rank_seconds": 0.6687164303333096
+    },
+    "QuanLLM-V3-Carbon-8B": {
+      "rounds": 3,
+      "success": 3,
+      "mean_seconds": 15.508411263333452,
+      "checks": [
+        1,
+        1,
+        1
+      ],
+      "rank_seconds": 0.9894146456667082
+    },
+    "QuanLLM-V3-Carbon-14B": {
+      "rounds": 3,
+      "success": 3,
+      "mean_seconds": 16.379196550666546,
+      "checks": [
+        1,
+        1,
+        1
+      ],
+      "rank_seconds": 1.42484874999991
+    }
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "source": "https://arxiv.org/html/2502.13820#S5",
+  "dataset_hashes": {
+    "HE-R+": "d3e4f39e48afff078640a736c3da216c2b2b23905d321779e08d46c17cf00efb",
+    "MBPP-R+": "eaf63bb54844592235744c0bbaacce464169968ee1a0164a9e017d9b2400c956"
+  },
+  "public_top1_pct": {
+    "AceCodeRM-7B": {
+      "HE-R+": 68.3,
+      "MBPP-R+": 70.9
+    },
+    "AceCodeRM-32B": {
+      "HE-R+": 77.4,
+      "MBPP-R+": 74.9
+    },
+    "Nemotron-70B-Reward": {
+      "HE-R+": 60.4,
+      "MBPP-R+": 69.6
+    },
+    "Nemotron4-340B-Reward": {
+      "HE-R+": 76.2,
+      "MBPP-R+": 75.1
+    }
+  },
+  "carbon_results": {
+    "Carbon-4B": {
+      "HE-R+": {
+        "tasks": 164,
+        "success_by_verification_budget": {
+          "1": 0.7286585365853658,
+          "2": 0.9085365853658537,
+          "3": 0.9695121951219512,
+          "4": 1.0,
+          "5": 1.0
+        },
+        "mean_checks_until_success": 1.3932926829268293,
+        "tied_first": 1
+      },
+      "MBPP-R+": {
+        "tasks": 378,
+        "success_by_verification_budget": {
+          "1": 0.6388888888888888,
+          "2": 0.8227513227513228,
+          "3": 0.9193121693121693,
+          "4": 0.9761904761904762,
+          "5": 1.0
+        },
+        "mean_checks_until_success": 1.6428571428571428,
+        "tied_first": 4
+      }
+    },
+    "Carbon-8B": {
+      "HE-R+": {
+        "tasks": 164,
+        "success_by_verification_budget": {
+          "1": 0.75,
+          "2": 0.9085365853658537,
+          "3": 0.9695121951219512,
+          "4": 0.9878048780487805,
+          "5": 1.0
+        },
+        "mean_checks_until_success": 1.3841463414634145,
+        "tied_first": 0
+      },
+      "MBPP-R+": {
+        "tasks": 378,
+        "success_by_verification_budget": {
+          "1": 0.6957671957671958,
+          "2": 0.8796296296296297,
+          "3": 0.9470899470899471,
+          "4": 0.9788359788359788,
+          "5": 1.0
+        },
+        "mean_checks_until_success": 1.4986772486772486,
+        "tied_first": 0
+      }
+    },
+    "Carbon-14B": {
+      "HE-R+": {
+        "tasks": 164,
+        "success_by_verification_budget": {
+          "1": 0.7652439024390244,
+          "2": 0.9207317073170732,
+          "3": 0.975609756097561,
+          "4": 0.9878048780487805,
+          "5": 1.0
+        },
+        "mean_checks_until_success": 1.350609756097561,
+        "tied_first": 1
+      },
+      "MBPP-R+": {
+        "tasks": 378,
+        "success_by_verification_budget": {
+          "1": 0.7513227513227513,
+          "2": 0.8968253968253969,
+          "3": 0.9603174603174603,
+          "4": 0.9947089947089947,
+          "5": 1.0
+        },
+        "mean_checks_until_success": 1.3968253968253967,
+        "tied_first": 0
+      }
+    }
+  },
+  "uniform_random_mean_checks": 3
+}

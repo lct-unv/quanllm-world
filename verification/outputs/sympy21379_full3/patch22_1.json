@@ -1,0 +1,28 @@
+{
+  "seconds": 2852.7316621209998,
+  "tests": 10303,
+  "suite": "4468a96df6368710f25ef2faf103fe50954666bec3496595db310f21abe4b39d",
+  "failures": [
+    "sympy.integrals.tests.test_manual::test_manualintegrate_trigonometry",
+    "sympy.integrals.tests.test_manual::test_issue_10847",
+    "sympy.solvers.ode.tests.test_single::test_slow_examples_nth_linear_constant_coeff_var_of_parameters",
+    "sympy.solvers.ode.tests.test_systems::test_linear_new_order1_type2_de_lorentz_slow_check",
+    "sympy.solvers.ode.tests.test_systems::test_linear_3eq_order1_type4_long_dsolve_dotprodsimp",
+    "sympy.solvers.ode.tests.test_systems::test_linear_3eq_order1_type4_long_check"
+  ],
+  "skip_count": 664,
+  "target": [
+    "sympy.core.tests.test_arit::test_Mod"
+  ],
+  "broken": [],
+  "cpu": 4,
+  "candidate": 22,
+  "started": "2026-12-14T13:53:28+08:00",
+  "ended": "2026-12-14T14:41:02+08:00",
+  "issue10847_failed": true,
+  "new_vs_original": [
+    "sympy.integrals.tests.test_manual::test_issue_10847",
+    "sympy.integrals.tests.test_manual::test_manualintegrate_trigonometry",
+    "sympy.solvers.ode.tests.test_single::test_slow_examples_nth_linear_constant_coeff_var_of_parameters"
+  ]
+}
